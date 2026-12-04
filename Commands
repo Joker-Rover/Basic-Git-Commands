@@ -1,0 +1,63 @@
+#Create a directory
+mkdir (filename)
+
+#Get into the directory
+cd (filename)
+
+#Have access to folders in desktop
+cd /c/Users/User/Desktop
+
+#Open the code editor
+code .
+
+#Configuring username and useremail
+git config --global user.name "Joker-Rover"
+git config --global user.email s25308.wen@stu.scie.com.cn
+
+#Initializing git repository
+git init 
+
+#Lose repository
+rm -rf .git
+
+#Commit changes to the repository(initializing)
+git commit -m "initial commit"
+
+#Adding changes to staging area
+git add .
+
+#Write contents to a file with replacement
+echo (content) > (filename)
+
+#Append contents to the original file
+echo (content) >> (filename)
+
+#Create a file
+touch (filename)
+
+#Check untracked files
+git status
+
+#Remove file from working directory and staging area
+rm (filename)
+
+#Rename the file
+mv (original filename) (new filename)
+
+#Ignore specific files
+(filename) > .gitignore
+
+#Show files in staging area
+git ls-files
+
+#Untrack files(commited already) from the staging area, but keeping the file in working directory
+git rm --cached -r (filename)
+
+#Go back to the previous directory
+cd -
+
+#Delete the directory
+rm -r (directory)
+
+#Review the things in staging area
+git diff --staged
