@@ -73,3 +73,6 @@ git log
 
 #View specific commit
 git show (ID of commit)
+
+#Remove the file from staging area and get back to the previous commited stage
+git restore --staged (filename)
