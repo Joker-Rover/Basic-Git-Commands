@@ -42,7 +42,7 @@ touch (filename)
 git status
 
 #Remove file from working directory and staging area
-rm (filename)
+git rm (filename)
 
 #Rename the file
 mv (original filename) (new filename)
@@ -59,8 +59,8 @@ git rm --cached -r (filename)
 #Go back to the previous directory
 cd -
 
-#Delete the directory
-rm -r (directory)
+#Delete the directory in staging area and working directory 
+git rm -r (directory)
 
 #Review the things in staging area
 git diff --staged
@@ -74,5 +74,41 @@ git log
 #View specific commit
 git show (ID of commit)
 
-#Remove the file from staging area and get back to the previous commited stage
+#Remove the file from the staging area and return to the previous stage
 git restore --staged (filename)
+
+#Replace the content of file in working directory with the staging area file
+git restore (filename)
+
+#Remove all untracked files
+git clean -fd
+
+#Restore the file to the previous commit
+git restore --source=(ID of commit) (filename)
+
+#Check all the branches
+git branch
+
+#Create a branch(copy) of main and switch to that
+git switch -c (branchname)
+
+#Switch to another branch
+git switch (branchname)
+
+#Merge the branch with main
+git merge (branchname)
+
+#Delete branch that have been fully merged
+git branch -d (branchname)
+
+#Cloning files from remote repository
+git clone (https:...)
+
+#Adding the origin before push
+git remote add origin (https:...)
+
+#Push the branch(main) to the remote repository
+git pust -u origin (branchname)
+
+#Pull the files back from remote repository to the staging area and working repository
+git pull origin (branchname:main)
