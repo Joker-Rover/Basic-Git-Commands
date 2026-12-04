@@ -14,6 +14,9 @@ code .
 git config --global user.name "Joker-Rover"
 git config --global user.email s25308.wen@stu.scie.com.cn
 
+#Check all global settings
+git config --global -e
+
 #Initializing git repository
 git init 
 
@@ -61,3 +64,12 @@ rm -r (directory)
 
 #Review the things in staging area
 git diff --staged
+
+#View modification of files in vscode
+git difftool --staged
+
+#Look at history commits
+git log
+
+#View specific commit
+git show (ID of commit)
